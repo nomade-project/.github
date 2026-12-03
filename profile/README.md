@@ -8,7 +8,7 @@
 
 *Your memory. Your infrastructure. Any AI.*
 
-[V1.0 — In preparation](https://github.com/nomade-project/NOMADE-Community)
+[NOMADE Community](https://github.com/nomade-project/NOMADE-Community) · [Latest stable release](https://github.com/nomade-project/NOMADE-Community/releases/latest) · [Documentation française](https://github.com/nomade-project/NOMADE-Community/blob/main/docs/guide/index.md) · [English documentation](https://github.com/nomade-project/NOMADE-Community/blob/main/docs/guide/en-index.md)
 
 </div>
 
@@ -30,17 +30,14 @@ Instead of scattering knowledge across isolated chats, NOMADE aims to provide a 
 | **Markdown-native knowledge** | Keep documentation human-readable and portable, with optional Obsidian workflows. |
 | **Self-hosted by design** | Choose where your memory lives and control access to it. |
 
-## Built for everyone. Owned by you.
+## Get started
 
-Our first community release, **NOMADE V1.0**, is in preparation. The goal is a clean, installable distribution with no preloaded personal projects, a built-in guide and documented setup.
+NOMADE Community is available under the Apache 2.0 license. It stores approved project memory in a self-hosted Markdown vault. ChatGPT, Claude and Antigravity can retrieve project context and submit reports according to the permissions you grant.
 
-The software is not yet publicly released. Installation instructions, supported integrations and release notes will accompany the qualified release. Apache 2.0 is the intended software license.
-
-## Join the journey
-
-Follow [**NOMADE Community**](https://github.com/nomade-project/NOMADE-Community) for the first release.
-
-Community feedback, real-world experience and contributions will help shape the next generation of NOMADE.
+- [Install or update NOMADE](https://github.com/nomade-project/NOMADE-Community/blob/main/docs/guide/installation-automatique.md) on a dedicated Debian or Raspberry Pi OS host.
+- [Connect an assistant](https://github.com/nomade-project/NOMADE-Community/blob/main/docs/guide/en-connect-assistant.md) and set its permissions from the owner dashboard.
+- [Set up the ChatGPT plugin](https://github.com/nomade-project/NOMADE-Community/blob/main/plugins/chatgpt/README.md) with the ZIP generated for your authorized MCP connector.
+- [Contribute to NOMADE Community](https://github.com/nomade-project/NOMADE-Community/blob/main/CONTRIBUTING.md) or report an issue in its repository.
 
 ---
 
